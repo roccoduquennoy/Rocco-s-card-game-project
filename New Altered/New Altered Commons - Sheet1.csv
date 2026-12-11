@@ -1,0 +1,228 @@
+Nome,Hand Cost,Reserve Cost,B1,B2,B3,Time,Effect,Card_ID,HB1,HB2,HB3,HT,RB1,RB2,RB3,RT,Stat indicator Hand,Stat indicator reserve
+,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,
+Ratatosk:,1,2,2,3,2,1,R: +2 boosts,ALT_COR_B_BR_04_C,2,3,2,1,4,5,4,1,7,6.5
+Issun-Boshi,1,1,2,2,3,1,,ALT_COR_B_BR_05_C,2,2,3,1,2,2,3,1,7,7
+Tiny jinn,2,2,3,4,3,1,R: metti nel mana,ALT_COR_B_BR_06_C,3,4,3,1,3,4,3,1,5,5
+Bravos Tracers,2,2,6,6,6,1,H: fleeting,ALT_COR_B_BR_07_C,6,6,6,1,6,6,6,1,9,9
+Bravos pathfinder,2,2,0,6,6,1,,ALT_COR_B_BR_08_C,0,6,6,1,0,6,6,1,6,6
+Haven Trainee,2,3,6,3,3,1,R: +2 boosts,ALT_COR_B_BR_09_C,6,3,3,1,8,5,5,1,6,6
+Red,2,2,3,2,2,2,,ALT_COR_B_BR_10_C,3,2,2,2,3,2,2,2,7,7
+Chiron,2,2,1,1,1,2,->: give 1 boost,ALT_COR_B_BR_11_C,2,2,2,2,2,2,2,2,6,6
+Hua Mulan,3,3,4,6,6,1,R: remove fleeting,ALT_COR_B_BR_12_C,4,6,6,1,4,6,6,1,5.333333333,5.333333333
+Kappa,3,4,3,3,3,1,Gigantic,ALT_COR_B_BR_13_C,6,6,6,1,6,6,6,1,6,4.5
+Bravos Vanguard,3,3,7,4,4,1,->: remove fleeting to target,ALT_COR_B_BR_14_C,7,4,4,1,7,4,4,1,5,5
+Haven Bouncer,3,3,5,5,5,1,H: Sabotage,ALT_COR_B_BR_15_C,5,5,5,1,5,5,5,1,5,5
+Bravos Bladedancer,1,3,1,1,0,1,"Seasoned
+-> 1 boost
+R: +1 time",ALT_COR_B_BR_16_C,2,2,1,1,3,3,2,2,5,5.333333333
+Haven Warrior,3,3,7,5,7,1,,ALT_COR_B_BR_17_C,7,5,7,1,7,5,7,1,6.333333333,6.333333333
+Sun Wukong,3,4,5,7,5,1,R: 3 boosts,ALT_COR_B_BR_18_C,5,7,5,1,8,10,8,1,5.666666667,6.5
+Mighty Jinn,3,3,5,5,0,1,Can be put in mana when leaves,ALT_COR_B_BR_19_C,5,5,0,1,5,5,0,1,3.333333333,3.333333333
+Atlas,5,5,5,5,5,1,Gigantic,ALT_COR_B_BR_20_C,10,10,10,1,10,10,10,1,6,6
+Achilles,5,5,6,6,6,2,Ward 1,ALT_COR_B_BR_21_C,6,6,6,2,6,6,6,2,7.2,7.2
+Shenlong,6,6,15,15,15,1,,ALT_COR_B_BR_22_C,15,15,15,1,15,15,15,1,7.5,7.5
+Tomoe Gozen,3,3,6,8,8,1,Cannot be played before 6 mana,ALT_COR_B_BR_23_C,6,9,9,1,6,9,9,1,8,8
+Kaibara,8,8,10,10,10,1,-> chose Gigantic or +1 time,ALT_COR_B_BR_24_C,10,10,10,2,10,10,10,2,7.5,7.5
+Helping Hand,1,1,,,,S,give +1 boost and remove fleeting to target,ALT_COR_B_BR_25_C,,,,,,,,,0,0
+Physical training,2,2,,,,S,give +4 boosts to target,ALT_COR_B_BR_26_C,,,,,,,,,0,0
+Mana channeling,2,2,,,,FS,Put me into mana,ALT_COR_B_BR_27_C,,,,,,,,,0,0
+Intimidation,2,2,,,,FS,Bounce a unit,ALT_COR_B_BR_28_C,,,,,,,,,0,0
+Mana eruption,3,3,,,,FS,Destroy a unit and one of your mana,ALT_COR_B_BR_29_C,,,,,,,,,0,0
+Haven,2,2,,,,P,"-> resupply
+Your units get “R: 1 boost”",ALT_COR_B_BR_30_C,,,,,,,,,0,0
+Paper Herald,1,1,0,0,2,2,,ALT_COR_B_OR_04_C,0,0,2,2,0,0,2,2,4,4
+Ordis Trooper,1,1,1,1,1,2,,ALT_COR_B_OR_05_C,1,1,1,2,1,1,1,2,6,6
+Ordis Cadets,2,2,1,1,0,2,-> Create 1 recruit in each expedition,ALT_COR_B_OR_06_C,2,2,1,2,2,2,1,2,5,5
+Monolith rune scribe,2,2,2,2,2,2,,ALT_COR_B_OR_07_C,2,2,2,2,2,2,2,2,6,6
+Monolith legate,2,2,2,2,2,1,"D: Sabotage, if oppo’s reserve is empty + 1 time",ALT_COR_B_OR_08_C,2,2,2,1,2,2,2,1,3,3
+Frog prince,2,2,2,0,4,2,,ALT_COR_B_OR_09_C,2,0,4,2,2,0,4,2,6,6
+Monolith archivist,2,2,4,4,4,2,defender,ALT_COR_B_OR_10_C,4,4,4,2,4,4,4,2,12,12
+Ozma,2,2,0,1,1,3,"When i leave, if 5+ units, draw 1",ALT_COR_B_OR_11_C,0,1,1,3,0,1,1,3,3,3
+The Council,4,4,4,4,4,2,"No H, R, -> triggers on my side",ALT_COR_B_OR_12_C,4,4,4,2,4,4,4,2,6,6
+Ordis Gatekeeper,3,3,1,3,1,2,-> create 2 recruits in my expedition,ALT_COR_B_OR_13_C,2,4,2,2,2,4,2,2,5.333333333,5.333333333
+Ordis Spy,3,2,4,4,4,1,H: sabotage,ALT_COR_B_OR_14_C,4,4,4,1,4,4,4,1,4,6
+Kakoba,3,3,4,4,4,1,"-> 3+ units, 3 boosts to target",ALT_COR_B_OR_15_C,7,7,7,1,7,7,7,1,7,7
+Ordis Attorney,3,3,3,3,3,2,D: -1 time to draw 1,ALT_COR_B_OR_16_C,3,3,3,2,3,3,3,2,6,6
+Jeanne d’Arc,4,4,2,2,2,2,When my time decreases create 1 recruit in each expedition,ALT_COR_B_OR_17_C,4,4,4,2,4,4,4,2,6,6
+Quetzalcoatl,4,4,3,3,3,2,"When oppo draws, create 1 recruit in target expedition",ALT_COR_B_OR_18_C,3.5,3.5,3.5,2,3.5,3.5,3.5,2,5.25,5.25
+Issitoq,6,6,4,4,4,2,The other side cannot advance,ALT_COR_B_OR_19_C,4,4,4,2,4,4,4,2,4,4
+Anubis,5,5,8,8,8,1,->: Each player sacrifices 1 unit,ALT_COR_B_OR_20_C,8,8,8,1,8,8,8,1,4.8,4.8
+Robin Hood,4,4,3,3,3,2,Units cost 1 more,ALT_COR_B_OR_21_C,3,3,3,2,3,3,3,2,4.5,4.5
+Thoth,3,3,3,3,2,2,"N: if i’m behind, create 1 recruit in my expedition.",ALT_COR_B_OR_22_C,3.5,3.5,2.5,2,3.5,3.5,2.5,2,6.333333333,6.333333333
+Charge,2,2,,,,FS,1 boost to all units,ALT_COR_B_OR_23_C,,,,,,,,,0,0
+Teamwork training,2,2,,,,FS,Send to reserve a unit that costs less than the number of units you control.,ALT_COR_B_OR_24_C,,,,,,,,,0,0
+Sticky Notes Seals,3,3,,,,FS,Send to reserve a unit or permanent that costs 4 or more,ALT_COR_B_OR_25_C,,,,,,,,,0,0
+Open the Gates,5,5,,,,S,Create 4 recruits in each expedition,ALT_COR_B_OR_26_C,,,,,,,,,0,0
+Celebration Day,5,5,,,,FS,An expedition cannot advance,ALT_COR_B_OR_27_C,,,,,,,,,0,0
+The Monolith,5,5,,,,P,Your units enter with 1 boost,ALT_COR_B_OR_28_C,,,,,,,,,0,0
+Grand Endeavor,6,6,,,,P,N: An expeditions advances,ALT_COR_B_OR_29_C,,,,,,,,,0,0
+Ordis Carrier,2,2,,,,P,N: Create 1 recruit in your right expedition,ALT_COR_B_OR_30_C,,,,,,,,,0,0
+Muna Caregiver,1,1,2,1,1,1,C: +1 time to target,ALT_COR_B_MU_04_C,2,1,1,1,2,1,1,1,4,4
+Kitsune,2,2,0,3,3,2,H: Each player draws 1,ALT_COR_B_MU_05_C,0,3,3,2,0,3,3,2,6,6
+Spindle Harvesters,1,1,1,0,0,3,,ALT_COR_B_MU_06_C,1,0,0,3,1,0,0,3,3,3
+Mowgli,2,1,3,1,1,2,,ALT_COR_B_MU_07_C,3,1,1,2,3,1,1,2,5,10
+Sneezer Shroom,2,2,1,1,1,3,,ALT_COR_B_MU_08_C,1,1,1,3,1,1,1,3,4.5,4.5
+Kodama,2,2,3,3,3,3,"H: sleep
+R: -2 time +2 boosts",ALT_COR_B_MU_09_C,3,3,3,2,5,5,5,1,9,7.5
+Yong-su,3,3,3,3,3,2,"->: if 3+ plants, +1 boost",ALT_COR_B_MU_10_C,4,4,4,2,4,4,4,2,8,8
+Inari,3,2,6,3,6,1,,ALT_COR_B_MU_11_C,6,3,6,1,6,3,6,1,5,7.5
+Daughter of Yggdrasil,3,3,5,5,3,2,H: oppo draws 1,ALT_COR_B_MU_12_C,5,5,3,2,5,5,3,2,8.666666667,8.666666667
+Muna Druid,3,2,6,5,5,1,C: +1 time to target,ALT_COR_B_MU_13_C,6,5,5,1,6,5,5,1,5.333333333,8
+Cornunnos,4,3,4,4,4,2,,ALT_COR_B_MU_14_C,4,4,4,2,4,4,4,2,6,8
+Dracaena,3,3,0,2,2,3,N: +1 boost,ALT_COR_B_MU_15_C,1,3,3,3,1,3,3,3,7,7
+Aloe Vera,3,3,2,2,4,2,N: Resupply,ALT_COR_B_MU_16_C,2,2,4,2,2,2,4,2,5.333333333,5.333333333
+Aja,4,4,4,5,4,2,->: Each player ramps 1 from the deck,ALT_COR_B_MU_17_C,4,5,4,2,4,5,4,2,6.5,6.5
+Parvati,4,2,3,0,3,2,H: +2 time to target,ALT_COR_B_MU_18_C,3,0,3,4,3,0,3,2,6,6
+Verdantback,4,4,8,8,10,2,Defender,ALT_COR_B_MU_19_C,8,8,10,2,8,8,10,2,13,13
+Coniferal Coneman,5,5,4,4,4,3,,ALT_COR_B_MU_20_C,4,4,4,3,4,4,4,3,7.2,7.2
+Son of Yggdrasil,6,6,5,3,3,2,Gigantic,ALT_COR_B_MU_21_C,10,6,6,2,10,6,6,2,7.333333333,7.333333333
+Hydracaena,7,7,6,6,6,2,N: +1 time and + 6 boosts,ALT_COR_B_MU_22_C,6,6,6,10,6,6,6,10,25.71428571,25.71428571
+Muna Merchant,2,3,3,2,1,2,R: draw 1,ALT_COR_B_MU_23_C,3,2,1,2,3,2,1,2,6,4
+Bountiful Meadow,2,2,,,,P,T: next plant costs 1 less,ALT_COR_B_MU_24_C,,,,,,,,,0,0
+Meditation training,2,2,,,,S,Give +1 time to target,ALT_COR_B_MU_25_C,,,,,,,,,0,0
+Mana Reaping,3,3,,,,FS,Put a unit into mana,ALT_COR_B_MU_26_C,,,,,,,,,0,0
+Nurture,2,1,,,,S,Give +1 boost to 2 different targets,ALT_COR_B_MU_27_C,,,,,,,,,0,0
+Beauty sleep,1,2,,,,S,Sleep and +1 time to a target,ALT_COR_B_MU_28_C,,,,,,,,,0,0
+Harvest,1,2,,,,S,Resupply,ALT_COR_B_MU_29_C,,,,,,,,,0,0
+The Spindle,3,3,,,,P,Your units have +2 ward,ALT_COR_B_MU_30_C,,,,,,,,,0,0
+Studious Disciple,1,1,1,1,2,1,C: The next spell costs 1 less,ALT_COR_B_YZ_04_C,1,1,2,1,1,1,2,1,4,4
+Moonlight Jellyfish,1,1,1,0,1,2,When I’m sacrificed put me in reserve,ALT_COR_B_YZ_05_C,1,0,1,2,1,0,1,2,4,4
+Tooth Fairy,2,2,3,3,3,1,H: Sabotage,ALT_COR_B_YZ_06_C,3,3,3,1,3,3,3,1,4.5,4.5
+Kadigiran Mage-Dancer,2,2,0,0,0,2,"When you play a spell, +1 boost",ALT_COR_B_YZ_07_C,2,2,2,2,2,2,2,2,6,6
+Yzmir Stargazer,2,1,3,3,2,1,Hidden,ALT_COR_B_YZ_08_C,3,3,2,1,3,3,2,1,4,8
+Lady of the Lake,2,2,3,3,5,1,Hidden,ALT_COR_B_YZ_09_C,3,3,5,1,3,3,5,1,5.5,5.5
+Baku,4,2,2,2,2,2,H: Oppo discards a card,ALT_COR_B_YZ_10_C,2,2,2,2,2,2,2,2,3,6
+Baba Yaga,3,2,2,2,2,2,H: Draw 1,ALT_COR_B_YZ_11_C,2,2,2,2,2,2,2,2,4,6
+Kadigiran Alchemist,3,1,2,2,2,1,"Hidden
+H: +1 time +1 boost",ALT_COR_B_YZ_12_C,3,3,3,2,2,2,2,1,6,6
+Alice,3,3,4,4,6,1,"Hidden
+->: I can switch expedition",ALT_COR_B_YZ_13_C,4,4,6,1,4,4,6,1,4.666666667,4.666666667
+Flamel,4,3,7,5,5,1,H: bounce a spell from reserve,ALT_COR_B_YZ_14_C,7,5,5,1,7,5,5,1,4.25,5.666666667
+Kuwat,4,4,5,5,5,2,"Hidden
+->: Sacrifice a unit",ALT_COR_B_YZ_15_C,5,5,5,2,5,5,5,2,7.5,7.5
+Dorothy,4,3,6,5,5,1,H: -1 time to target,ALT_COR_B_YZ_16_C,6,5,5,1,6,5,5,1,4,5.333333333
+The Kraken,8,8,0,0,8,2,"->: Sacrifice a unit
+All bioms are considered B3
+Gigantic",ALT_COR_B_YZ_17_C,16,16,16,2,16,16,16,2,12,12
+Sakarabru,7,4,4,4,4,2,H: Facing expeditions moves backwards,ALT_COR_B_YZ_18_C,,,,,,,,,0,0
+Magical Training,1,3,,,,S,Draw 1,ALT_COR_B_YZ_19_C,,,,,,,,,0,0
+Gift of self,2,2,,,,FS,Sacrifice a unit to draw 2,ALT_COR_B_YZ_20_C,,,,,,,,,0,0
+Off you go,2,3,,,,S,-1 time to a unit that costs 4 or less,ALT_COR_B_YZ_21_C,,,,,,,,,0,0
+Spycraft,2,2,,,,FS,"Sabotage
+Resupply",ALT_COR_B_YZ_22_C,,,,,,,,,0,0
+Conjuring Seal,3,5,,,,S,Draw 2,ALT_COR_B_YZ_23_C,,,,,,,,,0,0
+Banishing Gate,4,4,,,,FS,Discard target,ALT_COR_B_YZ_24_C,,,,,,,,,0,0
+"Small Step, Giant Leap",6,6,,,,FS,Advance 1 expedition,ALT_COR_B_YZ_25_C,,,,,,,,,0,0
+Kraken's Wrath,5,5,,,,FS,Remove a total of 4 times from targets with a total cost of 5 or less.,ALT_COR_B_YZ_26_C,,,,,,,,,0,0
+Celestial Blast,6,6,,,,FS,Destroy up to 2 units,ALT_COR_B_YZ_27_C,,,,,,,,,0,0
+Baba's Isba,3,3,,,,P,T: the next spell costs 1 less,ALT_COR_B_YZ_28_C,,,,,,,,,0,0
+Aether Shard,5,5,,,,P,N: draw 1,ALT_COR_B_YZ_29_C,,,,,,,,,0,0
+The Kadigir,8,8,,,,P,T: next spell is free,ALT_COR_B_YZ_30_C,,,,,,,,,0,0
+Martengale,1,1,2,2,0,1,C: next card costs 1 less,ALT_COR_B_LY_04_C,2,2,0,1,2,2,0,1,4,4
+Lyra Thespian,2,2,2,2,2,2,->: +1 boost if you have 3+ zeros,ALT_COR_B_LY_05_C,2,2,2,2,2,2,2,2,6,6
+Ouroboros Trickster,2,1,0,0,0,1,"Hidden
+->: +2 boosts to target",ALT_COR_B_LY_06_C,2,2,2,1,2,2,2,1,3,6
+Hathor,2,3,5,5,0,1,C: Bounce a card in reserve,ALT_COR_B_LY_07_C,5,5,0,1,5,5,0,1,5,3.333333333
+Lyra Skald,2,2,7,0,3,1,Hidden,ALT_COR_B_LY_08_C,7,0,3,1,7,0,3,1,5,5
+Tanuki,3,2,3,3,0,2,H: Sabotage,ALT_COR_B_LY_09_C,3,3,0,2,3,3,0,2,4,6
+Ouroboros Inkcaster,2,2,2,2,1,2,"When I go in reserve, bounce another card in reserve",ALT_COR_B_LY_10_C,2,2,1,2,2,2,1,2,5,5
+Esmeralda,2,2,0,3,2,2,H: Resupply,ALT_COR_B_LY_11_C,0,3,2,2,0,3,2,2,5,5
+Lyra Navigator,2,2,0,0,4,2,,ALT_COR_B_LY_12_C,0,0,4,2,0,0,4,2,4,4
+Anansi,3,2,1,1,1,1,->: +2 boosts for each card in your reserve,ALT_COR_B_LY_13_C,1,1,1,1,1,1,1,1,1,1.5
+Lyra Cloth Dancer,3,2,0,3,2,2,"Hidden
+->: give fleeting to a target",ALT_COR_B_LY_14_C,0,3,2,2,0,3,2,2,3.333333333,5
+The Sandman,4,3,0,3,3,2,"Hidden
+H: Sleep and +1 time to a target",ALT_COR_B_LY_15_C,0,3,3,2,0,3,3,2,3,4
+Lyra Chronicler,3,3,9,6,0,1,Hidden,ALT_COR_B_LY_16_C,9,6,0,1,9,6,0,1,5,5
+,,,,,,,,ALT_COR_B_LY_17_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_18_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_19_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_20_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_21_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_22_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_23_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_24_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_25_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_26_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_27_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_28_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_29_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,ALT_COR_B_LY_30_C,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
+,,,,,,,,,,,,,,,,,#DIV/0!,#DIV/0!
